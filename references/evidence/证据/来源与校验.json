@@ -1,0 +1,492 @@
+{
+  "created_on": "2026-11-29",
+  "standard_identifier_supplied_by_user": "DB63/T 2589-2026",
+  "analysis_basis": "用户提供的地方标准编制说明（征求意见稿），按用户要求未继续查找正式全文。",
+  "source_md": {
+    "path": "用户提供的高原旅游防护指南-原文.md",
+    "bytes": 136504,
+    "sha256": "ed5cfdea4d2d51ba9d45925d88aad1493ab5c738dc19a2e4baf4fc905ce2414d",
+    "lines": 1926,
+    "page_markers": 64
+  },
+  "source_svg": {
+    "path": "用户提供的Skill架构.svg",
+    "bytes": 3837,
+    "sha256": "39e0c5f820b66a0ed233588485139e15d70190effd467965cb2508d22acddd0d",
+    "text_nodes": [
+      "游客健康信息 + 旅游计划",
+      "个人状态、目的地、行程海拔",
+      "医学知识库",
+      "CDC / WMS",
+      "地理环境数据",
+      "海拔 / 气象",
+      "游客健康数据",
+      "症状 / 监测",
+      "高原旅游健康防护 Skill",
+      "规则校验 · 风险识别 · AI 辅助决策",
+      "行前",
+      "风险评估",
+      "防护准备",
+      "行中",
+      "健康监测",
+      "行程调整",
+      "应急",
+      "危险信号识别",
+      "救援与下撤",
+      "个性化旅游健康防护方案"
+    ]
+  },
+  "source_files_modified": false,
+  "evidence_records": [
+    {
+      "id": "E01",
+      "title": "资料身份与底本版本",
+      "source_type": "资料身份",
+      "segments": [
+        {
+          "line_start": 1,
+          "line_end": 16,
+          "page_start": 1,
+          "page_end": 1,
+          "quoted_text_sha256": "0cabd9903daa84e16246108fc5edd940f31fea3b67825920891ed510f4c49c80"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "第4章：四项总体原则",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 405,
+          "line_end": 417,
+          "page_start": 13,
+          "page_end": 13,
+          "quoted_text_sha256": "ebfb873954dac79f3213c9fcd92ce47ab4c62b63bcede37f394d203b82ea01ea"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "title": "3.1至3.4：高原、高原反应及适应概念",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 287,
+          "line_end": 288,
+          "page_start": 9,
+          "page_end": 9,
+          "quoted_text_sha256": "8c2af9a582a201cafb9077b413292d09331f613c5873538c500d8f289aeec25d"
+        },
+        {
+          "line_start": 312,
+          "line_end": 315,
+          "page_start": 10,
+          "page_end": 10,
+          "quoted_text_sha256": "cbe7578458bc5a99263e283260683b3e60b98789317cca99e225e46928e7d32d"
+        },
+        {
+          "line_start": 340,
+          "line_end": 343,
+          "page_start": 11,
+          "page_end": 11,
+          "quoted_text_sha256": "339499e92fe0450203d9fedfdd1383a74130d77ed42e5af6966112e9879a202f"
+        },
+        {
+          "line_start": 386,
+          "line_end": 388,
+          "page_start": 12,
+          "page_end": 12,
+          "quoted_text_sha256": "97f7e1b9d8dcf4cd974feb145448ee649dc92b858a253d3787d80b6b1f0d4b96"
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "5.1：行前健康评估",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 428,
+          "line_end": 430,
+          "page_start": 14,
+          "page_end": 14,
+          "quoted_text_sha256": "9ab0f2b362da172d89d3e3566ff26c722d1a327153329f23997988bc2b9876ec"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "title": "5.2：目的地、气象与健康知识准备",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 480,
+          "line_end": 485,
+          "page_start": 16,
+          "page_end": 16,
+          "quoted_text_sha256": "7ee2cd8b3d8c4f40c1cbee0f49b37d0e310e6b9ab6b505945f5886e17f03de4b"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "title": "5.3：心理准备与文化尊重",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 518,
+          "line_end": 520,
+          "page_start": 17,
+          "page_end": 17,
+          "quoted_text_sha256": "4a8ff6a7a368374994c2ed26a0a99a9726e693599d95dcdf6cc7be674cebd4b8"
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "title": "5.4：身体准备、锻炼与健康产品",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 550,
+          "line_end": 565,
+          "page_start": 18,
+          "page_end": 19,
+          "quoted_text_sha256": "71cd465950b3a3174f5eb2a4c53ca06562e311e2a1bddf3bcfd4437cad67d2ed"
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "title": "5.5：物资准备",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 588,
+          "line_end": 603,
+          "page_start": 20,
+          "page_end": 20,
+          "quoted_text_sha256": "d69931b00b422d1640979036372e49c11b8fbe80edceb1947397816ee630d0b8"
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "title": "5.6：应急准备",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 713,
+          "line_end": 719,
+          "page_start": 24,
+          "page_end": 24,
+          "quoted_text_sha256": "c40e978f0f51198ad6fce6aad9180c5d57a3a92b1c144a36ef253bfa26e7a1d0"
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "5.7：阶梯习服",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 742,
+          "line_end": 744,
+          "page_start": 25,
+          "page_end": 25,
+          "quoted_text_sha256": "f82d72f3262023d9b9545ed77cf7e4e88c781e435403a3d595ad05a1fad7a9d1"
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "title": "6.1：行程、住宿与海拔分段",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 792,
+          "line_end": 810,
+          "page_start": 27,
+          "page_end": 27,
+          "quoted_text_sha256": "83012b5f9b4f0b81c599e69486a701d93a4ef92a5e7c4881964512bb6fa34773"
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "title": "6.2：首次监测与自评",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1026,
+          "line_end": 1028,
+          "page_start": 34,
+          "page_end": 34,
+          "quoted_text_sha256": "19e92ddd3412ce70884bbc847f5d6681cd13c3c7b5e7eb62a9f73bafe0e2709f"
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "title": "6.3：两禁、三慢、四不宜",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1072,
+          "line_end": 1079,
+          "page_start": 36,
+          "page_end": 36,
+          "quoted_text_sha256": "46132303f6c59f9d8759f0cd1476324511e31e7e7048a4ba3bf809f0e9984187"
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "title": "6.4：睡眠、饮食、饮水、洗澡",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1093,
+          "line_end": 1105,
+          "page_start": 36,
+          "page_end": 37,
+          "quoted_text_sha256": "6bbff3e15f419ed893193bc8e7ca78550fffbc8395aff34ba0abee1d1cee26bf"
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "title": "6.5：实时环境防护",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1259,
+          "line_end": 1266,
+          "page_start": 42,
+          "page_end": 42,
+          "quoted_text_sha256": "90f06fbe2f4cc16d995dbb27fed42bdb7fc4c6d238363ca463c540689893d9f0"
+        }
+      ]
+    },
+    {
+      "id": "E16",
+      "title": "6.6：动物及环境接触防护",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1288,
+          "line_end": 1303,
+          "page_start": 43,
+          "page_end": 43,
+          "quoted_text_sha256": "20779a4b15721d482475d0257020fb4a1b1e6b9bcda38043c9c64a47fc9506b6"
+        }
+      ]
+    },
+    {
+      "id": "E17",
+      "title": "6.7：耳压与特殊人群",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1321,
+          "line_end": 1337,
+          "page_start": 44,
+          "page_end": 45,
+          "quoted_text_sha256": "57fff9ecec40e5374d78e2ab920fb5de5488b7a7e6bffbf2eaf24e5c7666b964"
+        }
+      ]
+    },
+    {
+      "id": "E18",
+      "title": "7.1：身体不适或设备预警后评估",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1461,
+          "line_end": 1464,
+          "page_start": 49,
+          "page_end": 49,
+          "quoted_text_sha256": "8a296f936e2ccce135734745ecd608a6049f21ca38ca6c759955198054477390"
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "title": "7.2：分级应对",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1471,
+          "line_end": 1473,
+          "page_start": 49,
+          "page_end": 49,
+          "quoted_text_sha256": "396e087874db9d92b7c3f96a41fab7b4e5a62684b86224bc42617e2b99048e70"
+        }
+      ]
+    },
+    {
+      "id": "E20",
+      "title": "7.3：紧急危险信号",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1481,
+          "line_end": 1490,
+          "page_start": 49,
+          "page_end": 50,
+          "quoted_text_sha256": "b197ae1bfc879a8440de0ef8340498acbb6b726e3c3e96712235938d384b8703"
+        }
+      ]
+    },
+    {
+      "id": "E21",
+      "title": "7.4：旅游服务主体支援救助",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1515,
+          "line_end": 1526,
+          "page_start": 50,
+          "page_end": 51,
+          "quoted_text_sha256": "371561bdad47062d64e72eaad849c628c40b1cd5c1cacadb46048c8cb140fabc"
+        }
+      ]
+    },
+    {
+      "id": "E22",
+      "title": "第8章：离开高原后防护",
+      "source_type": "拟定条款",
+      "segments": [
+        {
+          "line_start": 1615,
+          "line_end": 1616,
+          "page_start": 54,
+          "page_end": 54,
+          "quoted_text_sha256": "f9491f54c92961a58dc9ed9aff7e54a2eb7a3a4323d2b7ccd2ef4539a17ec9ae"
+        },
+        {
+          "line_start": 1630,
+          "line_end": 1635,
+          "page_start": 54,
+          "page_end": 55,
+          "quoted_text_sha256": "f9fbb6b4ed8ebc8dff8f897d9de4f20807acbb92b0d38d3cb42995a48f37e412"
+        }
+      ]
+    },
+    {
+      "id": "E23",
+      "title": "附录A：暂缓进入高原及医师评估",
+      "source_type": "附录拟定内容，含待定批注",
+      "segments": [
+        {
+          "line_start": 1638,
+          "line_end": 1673,
+          "page_start": 55,
+          "page_end": 56,
+          "quoted_text_sha256": "c177aaba32816dcc8a804e9b8f8748b4f745a7dfc8f26fb510f3334fddab3157"
+        }
+      ]
+    },
+    {
+      "id": "E24",
+      "title": "附录B：症状评分及分段",
+      "source_type": "附录拟定内容",
+      "segments": [
+        {
+          "line_start": 1853,
+          "line_end": 1887,
+          "page_start": 62,
+          "page_end": 63,
+          "quoted_text_sha256": "0ba5e161bde5929cddcb1abbe253bf78fe884910297624e9b50ed62943d5a4f1"
+        }
+      ]
+    },
+    {
+      "id": "E25",
+      "title": "附录C：分级应对及旅行建议",
+      "source_type": "附录拟定内容，原表格有转写断行",
+      "segments": [
+        {
+          "line_start": 1892,
+          "line_end": 1920,
+          "page_start": 63,
+          "page_end": 64,
+          "quoted_text_sha256": "00f5dc0940fae74ca432fd23d49d110b4a180e4eabed28fa7d00a2b9922d5431"
+        }
+      ]
+    },
+    {
+      "id": "E26",
+      "title": "6.1之后所引文献：睡眠海拔口径",
+      "source_type": "参考文献引文，不是新增条款",
+      "segments": [
+        {
+          "line_start": 936,
+          "line_end": 939,
+          "page_start": 30,
+          "page_end": 30,
+          "quoted_text_sha256": "2fdd396ce51efa6bc76e8b9ce98ecc5ae4a12584e3438a034fef12f52bc2db6a"
+        }
+      ]
+    },
+    {
+      "id": "E27",
+      "title": "编制说明中的海拔与环境线性说法",
+      "source_type": "编制论证文字",
+      "segments": [
+        {
+          "line_start": 185,
+          "line_end": 201,
+          "page_start": 6,
+          "page_end": 6,
+          "quoted_text_sha256": "1c99db7fffcf0df4cd6cde9b1b7ae1d6ac44447886cc6db6e422166711a422fd"
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "title": "第8章后所引职业作业人员检查方案",
+      "source_type": "参考文献引文，适用职业作业场景",
+      "segments": [
+        {
+          "line_start": 1618,
+          "line_end": 1629,
+          "page_start": 54,
+          "page_end": 54,
+          "quoted_text_sha256": "ce091d52966ea19cc9b8158b402aa78f55365203e2525a1bd47ebb2c8f4823cc"
+        }
+      ]
+    },
+    {
+      "id": "E29",
+      "title": "7.4后所引团队供氧设施数量",
+      "source_type": "参考文献引文，非普通游客通用配备量",
+      "segments": [
+        {
+          "line_start": 1610,
+          "line_end": 1614,
+          "page_start": 54,
+          "page_end": 54,
+          "quoted_text_sha256": "29942a02ab587b5d9387c43d4c67d96e410816208d9af3eb86a92ec2734b0347"
+        }
+      ]
+    }
+  ],
+  "report": {
+    "filename": "高原旅游健康防护指南-按Skill架构分析.md",
+    "sha256": "b0bf77137ec69495e047f1ecc9bcd74056c6d167d88b2c4efd32cd864c6594ec"
+  },
+  "language_review": [
+    "academic-humanizer：精简套话、解释口径、保护引文数字",
+    "anti-defensive-writing：围绕可执行行程与救援主线组织，保留实际决策条件"
+  ],
+  "verification": [
+    "source copies byte-identical",
+    "all evidence excerpts sliced from source lines",
+    "evidence anchor coverage",
+    "Markdown fence pairing",
+    "SVG XML parsing"
+  ],
+  "packaging_note": "保留原核验数值；为可移植性，将原用户本机绝对路径改为来源文件名。"
+}

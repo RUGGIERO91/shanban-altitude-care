@@ -1,0 +1,4 @@
+interface:
+  display_name: "山伴高原护行"
+  short_description: "为户外俱乐部编制八模块高原健康方案、救援链及员工客户双版信息图"
+  default_prompt: "使用 $shanban-altitude-care，按我的出行与健康资料制作八模块防护方案，同时交付文字稿、工作人员版和客户版两张信息图长图。"

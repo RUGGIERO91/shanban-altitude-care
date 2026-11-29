@@ -1,0 +1,64 @@
+{
+  "skill": "shanban-altitude-care",
+  "version": "1.2.1",
+  "created_on": "2026-11-29",
+  "author_credit": "Shanban Altitude Care contributors; 用户与Codex协作整理",
+  "upstream": {
+    "repository": "huifer/WellAlly-health",
+    "maintainer": "huifer",
+    "copyright": "Copyright (c) 2026 WellAlly Tech",
+    "commit": "f604350c8448194ee7791495c1b3b84e1895c30b",
+    "license": "MIT",
+    "license_sha256": "c4c2ef9d945aa19a550f6a3c5e9d768c3190d6a8d9f1d8603654cfebd31d3e2d"
+  },
+  "discovery_source": {
+    "repository": "sickn33/agentic-awesome-skills",
+    "commit": "ee8ccaad5d3e1ffc7b31dd236e54e0aadf0bba3b",
+    "note": "保留许可与发现来源，未复制其新增CC BY 4.0正文。"
+  },
+  "case": {
+    "path": "references/cases/niuli-plan.md",
+    "source_filename": "日部乡牛里村个性化旅游健康防护方案-八模块指南融合版.md",
+    "source_sha256": "876b6b18754810ce21c27c2f7c6277a848cfa6fb2ee9cad345c262972838b4da",
+    "bundled_sha256": "8945ece399012c2d27d77e307771bf14ef8a137283acff1ebacd7ee69b2a89ed",
+    "adaptations": [
+      "新增冻结案例说明",
+      "将证据链接改为包内相对路径",
+      "公开版说明证据链接指向摘要与底本定位"
+    ],
+    "freshness": "2026-11-29冻结示例；不得复用为实时资料"
+  },
+  "guide": {
+    "identifier_supplied_by_user": "DB63/T 2589-2026",
+    "actual_material": "用户提供的地方标准编制说明（征求意见稿）",
+    "formal_full_text_verified": false,
+    "raw_path": null,
+    "raw_sha256": "ed5cfdea4d2d51ba9d45925d88aad1493ab5c738dc19a2e4baf4fc905ce2414d",
+    "raw_included": false,
+    "public_summary_path": "references/evidence/高原旅游健康防护指南-按Skill架构分析.md"
+  },
+  "architecture": {
+    "path": "references/evidence/证据/用户提供的Skill架构.svg",
+    "author": "用户提供，原文件未另署名",
+    "sha256": "39e0c5f820b66a0ed233588485139e15d70190effd467965cb2508d22acddd0d"
+  },
+  "images": [
+    {
+      "path": "references/cases/images/niuli-staff.png",
+      "method": "built-in imagegen",
+      "width": 724,
+      "height": 2172,
+      "sha256": "d103aee25be38d64a78f12a6ed362c3cff085aec5fae8d98f0d62c23c5ce85af"
+    },
+    {
+      "path": "references/cases/images/niuli-customer.png",
+      "method": "built-in imagegen",
+      "width": 724,
+      "height": 2172,
+      "sha256": "62fe4e54d6faade77b0798063a48ddb6a5b4a8f19097d04b1d61f3ebad47ac06"
+    }
+  ],
+  "runtime": "方案生成依靠指令与参考；scripts仅提供本地包结构校验与字符统计，依赖Python3.9+标准库；没有内置联网API、医学诊断器、自动监测或密钥。",
+  "revision_note": "修正完整方案的交付默认值：核定文字稿后继续生成、检查并交付工作人员版和客户版两张长图；明确只要文字时省略图片。保持入口主流程与目录，细节仍在references；保留来源、署名与MIT原文。 GitHub公开版不重分发指南全文和长引文；保留原创摘要、源文件校验值、条款与行页索引。",
+  "distribution": "github-public"
+}
